@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 // The top bar's height depends on its content, font, and skin. The workspace and the sticky rail
 // must follow the measured height: no phantom page scroll when the panel fits, and the rail never
 // moves (or slides under the bar) while the page scrolls.
-const SKINS = ["github-light", "catppuccin-latte", "famicom", "classic", "arcade", "phantom", "terminal"];
+const SKINS = ["github-light", "catppuccin-latte", "famicom", "classic", "arcade", "phantom", "terminal", "neo-brutalism"];
 const ONBOARDING_COMPLETED_KEY = "reigns-agent.creator-web.onboarding-completed";
 
 for (const skin of SKINS) {

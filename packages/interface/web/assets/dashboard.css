@@ -96,6 +96,23 @@
   font-family: Impact, Haettenschweiler, "Arial Black", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
 }
 
+:root[data-skin="neo-brutalism"] {
+  --bg: #fff1d6;
+  --panel: #ffffff;
+  --panel-2: #fffaf0;
+  --ink: #111111;
+  --muted: #3a3a3a;
+  --accent: #2f3bff;
+  --accent-2: #c2185b;
+  --danger: #d1203a;
+  --ok: #00703f;
+  --border: #111111;
+  --radius: 10px;
+  --button-ink: #ffffff;
+  font-family: "Segoe UI", Arial, "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  color-scheme: light;
+}
+
 :root[data-skin="terminal"] {
   --bg: #07100c;
   --panel: #0c1712;
@@ -363,6 +380,20 @@ textarea { resize: vertical; font-family: ui-monospace, "SFMono-Regular", monosp
 :root[data-skin="famicom"] .card,
 :root[data-skin="famicom"] .summary {
   box-shadow: 4px 4px 0 rgba(36, 33, 29, 0.18);
+}
+
+:root[data-skin="neo-brutalism"] .btn,
+:root[data-skin="neo-brutalism"] .panel,
+:root[data-skin="neo-brutalism"] .gauge,
+:root[data-skin="neo-brutalism"] .card,
+:root[data-skin="neo-brutalism"] .summary {
+  border-width: 2px;
+  box-shadow: 4px 4px 0 #111111;
+}
+
+:root[data-skin="neo-brutalism"] .topbar {
+  background: #ffd23f;
+  border-bottom: 3px solid #111111;
 }
 
 :root[data-skin="phantom"] .btn,

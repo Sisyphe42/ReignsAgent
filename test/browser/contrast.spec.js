@@ -7,7 +7,7 @@ import { scanContrast } from "./contrast-scan.js";
 // (including Phantom's painted ::after paper). Elements that sit on a gradient-only
 // background are skipped because their effective color cannot be read reliably; those
 // surfaces (primary buttons) use button ink tokens chosen for their gradients.
-const SKINS = ["github-light", "catppuccin-latte", "famicom", "classic", "arcade", "phantom", "terminal"];
+const SKINS = ["github-light", "catppuccin-latte", "famicom", "classic", "arcade", "phantom", "terminal", "neo-brutalism"];
 const PANELS = ["Overview", "Content", "Story", "Review", "AI Assist", "Preview", "Build", "Settings"];
 const ONBOARDING_COMPLETED_KEY = "reigns-agent.creator-web.onboarding-completed";
 
