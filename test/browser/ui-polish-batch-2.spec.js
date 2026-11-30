@@ -10,7 +10,7 @@ import { scanContrast } from "./contrast-scan.js";
  * configured: every request here runs the local planner.
  */
 const ONBOARDING_COMPLETED_KEY = "reigns-agent.creator-web.onboarding-completed";
-const SKINS = ["github-light", "catppuccin-latte", "famicom", "classic", "arcade", "phantom", "terminal", "neo-brutalism"];
+const SKINS = ["github-light", "catppuccin-latte", "famicom", "classic", "arcade", "phantom", "terminal", "sticker"];
 const FOG_HARBOR = readFileSync(new URL("../../fixtures/content/fog-harbor.cards.json", import.meta.url));
 // fog-harbor card whose text ends in a full-width period: "…要看过去一个月的进港记录。"
 const CJK_CARD_ID = "customs-inspector";

@@ -96,7 +96,7 @@
   font-family: Impact, Haettenschweiler, "Arial Black", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
 }
 
-:root[data-skin="neo-brutalism"] {
+:root[data-skin="sticker"] {
   --bg: #fff1d6;
   --panel: #ffffff;
   --panel-2: #fffaf0;
@@ -382,16 +382,16 @@ textarea { resize: vertical; font-family: ui-monospace, "SFMono-Regular", monosp
   box-shadow: 4px 4px 0 rgba(36, 33, 29, 0.18);
 }
 
-:root[data-skin="neo-brutalism"] .btn,
-:root[data-skin="neo-brutalism"] .panel,
-:root[data-skin="neo-brutalism"] .gauge,
-:root[data-skin="neo-brutalism"] .card,
-:root[data-skin="neo-brutalism"] .summary {
+:root[data-skin="sticker"] .btn,
+:root[data-skin="sticker"] .panel,
+:root[data-skin="sticker"] .gauge,
+:root[data-skin="sticker"] .card,
+:root[data-skin="sticker"] .summary {
   border-width: 2px;
   box-shadow: 4px 4px 0 #111111;
 }
 
-:root[data-skin="neo-brutalism"] .topbar {
+:root[data-skin="sticker"] .topbar {
   background: #ffd23f;
   border-bottom: 3px solid #111111;
 }

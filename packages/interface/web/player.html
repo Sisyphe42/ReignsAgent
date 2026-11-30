@@ -50,7 +50,7 @@
       border-width: 2px;
       box-shadow: 8px 8px 0 rgba(215, 25, 32, 0.18);
     }
-    :root[data-skin="neo-brutalism"] .player-card {
+    :root[data-skin="sticker"] .player-card {
       background: #ffffff;
       color: #111111;
       border: 3px solid #111111;
@@ -148,7 +148,7 @@
           <option value="classic">Classic</option>
           <option value="famicom">Famicom</option>
           <option value="phantom">Phantom</option>
-          <option value="neo-brutalism">Neo-Brutalism</option>
+          <option value="sticker">Sticker</option>
           <option value="arcade">Arcade</option>
           <option value="terminal">Terminal</option>
         </select>
@@ -223,7 +223,7 @@
     const escapeHtml = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
     const PERSIST_KEY = "reigns-agent.creator-web.skin";
     const DEFAULT_SKIN = "github-light";
-    const KNOWN_SKINS = new Set(["github-light", "catppuccin-latte", "classic", "famicom", "phantom", "neo-brutalism", "arcade", "terminal"]);
+    const KNOWN_SKINS = new Set(["github-light", "catppuccin-latte", "classic", "famicom", "phantom", "sticker", "arcade", "terminal"]);
     const SKIN_ALIASES = { workbench: "classic" };
     const params = new URLSearchParams(window.location.search);
     const requestedLocale = params.get("locale") || navigator.language || "en";

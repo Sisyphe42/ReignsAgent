@@ -28,7 +28,7 @@ export const SKINS = Object.freeze([
     muted: "#c8c1b5", border: "#f7f2e9", accent: "#d71920", accent2: "#f4f0e8", danger: "#d71920",
     ok: "#00a66a", buttonInk: "#f7f2e9", radius: "0px", shadow: "rgba(215, 25, 32, 0.34)", colorScheme: "dark"
   }),
-  skin("neo-brutalism", "Neo-Brutalism", "Thick ink, loud blocks", "#fff1d6", "#2f3bff", {
+  skin("sticker", "Sticker", "Thick ink, loud blocks", "#fff1d6", "#2f3bff", {
     bg: "#fff1d6", surface: "#ffffff", surface2: "#fffaf0", surface3: "#ffe9a8", ink: "#111111",
     muted: "#3a3a3a", border: "#111111", accent: "#2f3bff", accent2: "#c2185b", danger: "#d1203a",
     ok: "#00703f", buttonInk: "#ffffff", radius: "10px", shadow: "rgba(17, 17, 17, 0.16)", colorScheme: "light"

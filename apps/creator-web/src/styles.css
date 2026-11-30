@@ -190,10 +190,10 @@
   --font-ui: "Cascadia Mono", "SFMono-Regular", Consolas, ui-monospace, monospace;
 }
 
-/* Neo-Brutalism: flat cream paper, solid black ink, thick outlines, hard offset shadows, and
-   loud flat color blocks. The --nb-* tokens are skin-private decoration colors; text always sits
+/* Sticker (neo-brutalist): flat cream paper, solid black ink, thick outlines, hard offset shadows, and
+   loud flat color blocks. The --sticker-* tokens are skin-private decoration colors; text always sits
    on white, cream, or a light block so it keeps black ink. */
-:root[data-skin="neo-brutalism"] {
+:root[data-skin="sticker"] {
   --depth-mix: #fff;
   --bg: #fff1d6;
   --bg-grid: rgba(17, 17, 17, 0.09);
@@ -218,12 +218,12 @@
   --scrollbar-radius: 0px;
   --font-ui: "Segoe UI", Arial, "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Arial Black", "Segoe UI Black", "Helvetica Neue", Arial, sans-serif;
-  --nb-yellow: #ffd23f;
-  --nb-pink: #ff8fc7;
-  --nb-mint: #5ce1b9;
-  --nb-sky: #8fd3ff;
-  --nb-hard: 5px 5px 0 #111111;
-  --nb-hard-sm: 3px 3px 0 #111111;
+  --sticker-yellow: #ffd23f;
+  --sticker-pink: #ff8fc7;
+  --sticker-mint: #5ce1b9;
+  --sticker-sky: #8fd3ff;
+  --sticker-hard: 5px 5px 0 #111111;
+  --sticker-hard-sm: 3px 3px 0 #111111;
   color-scheme: light;
 }
 
@@ -10065,154 +10065,154 @@ summary:focus-visible {
   color: #c8c1b5;
 }
 
-/* Neo-Brutalism component treatments. Kept above the narrow-rail block so its skin-proof
+/* Sticker component treatments. Kept above the narrow-rail block so its skin-proof
    tab-strip sizing still wins at 800 px and below. */
-:root[data-skin="neo-brutalism"] body {
+:root[data-skin="sticker"] body {
   background:
     radial-gradient(circle, rgba(17, 17, 17, 0.13) 0 1px, transparent 1.4px) 0 0 / 22px 22px,
     var(--bg);
 }
 
-:root[data-skin="neo-brutalism"] body::before {
+:root[data-skin="sticker"] body::before {
   display: none;
 }
 
-:root[data-skin="neo-brutalism"] .topbar {
+:root[data-skin="sticker"] .topbar {
   border-bottom: 3px solid #111111;
-  background: var(--nb-yellow);
+  background: var(--sticker-yellow);
   box-shadow: 0 4px 0 #111111;
 }
 
 /* The AI pill becomes a flat black tag with a hard white offset instead of frosted glass. */
-:root[data-skin="neo-brutalism"] .ai-presence {
+:root[data-skin="sticker"] .ai-presence {
   background: #111111;
   box-shadow: 0 0 0 2px #111111, 4px 4px 0 #ffffff;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
 
-:root[data-skin="neo-brutalism"] :is(.panel, .card-editor, .choice-editor, .metric, .empty-state, .subsection, .play-card) {
+:root[data-skin="sticker"] :is(.panel, .card-editor, .choice-editor, .metric, .empty-state, .subsection, .play-card) {
   border: 3px solid #111111;
   background: #ffffff;
-  box-shadow: var(--nb-hard);
+  box-shadow: var(--sticker-hard);
 }
 
-:root[data-skin="neo-brutalism"] .subsection {
-  box-shadow: var(--nb-hard-sm);
+:root[data-skin="sticker"] .subsection {
+  box-shadow: var(--sticker-hard-sm);
 }
 
-:root[data-skin="neo-brutalism"] .empty-state {
+:root[data-skin="sticker"] .empty-state {
   background: #fff3c4;
 }
 
-:root[data-skin="neo-brutalism"] .panel::before {
+:root[data-skin="sticker"] .panel::before {
   height: 10px;
   border-bottom: 3px solid #111111;
   background: linear-gradient(
     90deg,
-    var(--nb-yellow) 0 34%,
-    var(--nb-pink) 34% 58%,
-    var(--nb-mint) 58% 82%,
-    var(--nb-sky) 82% 100%
+    var(--sticker-yellow) 0 34%,
+    var(--sticker-pink) 34% 58%,
+    var(--sticker-mint) 58% 82%,
+    var(--sticker-sky) 82% 100%
   );
 }
 
-:root[data-skin="neo-brutalism"] .panel :is(h2, h3) {
+:root[data-skin="sticker"] .panel :is(h2, h3) {
   font-family: var(--font-display);
   font-weight: 900;
   letter-spacing: -0.01em;
 }
 
-:root[data-skin="neo-brutalism"] .rail__item {
+:root[data-skin="sticker"] .rail__item {
   border-width: 2px;
   border-color: transparent;
   transition: transform 140ms ease, box-shadow 140ms ease, background 140ms ease, border-color 140ms ease;
 }
 
-:root[data-skin="neo-brutalism"] .rail__item:hover {
+:root[data-skin="sticker"] .rail__item:hover {
   border-color: #111111;
   background: #ffffff;
-  box-shadow: var(--nb-hard-sm);
+  box-shadow: var(--sticker-hard-sm);
   transform: translate(-1px, -1px);
 }
 
-:root[data-skin="neo-brutalism"] .rail__item--active {
+:root[data-skin="sticker"] .rail__item--active {
   color: #111111;
   border-color: #111111;
-  background: var(--nb-yellow);
-  box-shadow: var(--nb-hard-sm);
+  background: var(--sticker-yellow);
+  box-shadow: var(--sticker-hard-sm);
 }
 
-:root[data-skin="neo-brutalism"] .rail__item--active::before {
+:root[data-skin="sticker"] .rail__item--active::before {
   background: #111111;
 }
 
-:root[data-skin="neo-brutalism"] .rail__item--active :is(.rail__meta, small) {
+:root[data-skin="sticker"] .rail__item--active :is(.rail__meta, small) {
   color: #111111;
 }
 
-:root[data-skin="neo-brutalism"] :is(.btn, .link-button, .file-button, .icon-button) {
+:root[data-skin="sticker"] :is(.btn, .link-button, .file-button, .icon-button) {
   border: 2px solid #111111;
-  box-shadow: var(--nb-hard-sm);
+  box-shadow: var(--sticker-hard-sm);
   font-weight: 700;
   transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease, color 120ms ease;
 }
 
-:root[data-skin="neo-brutalism"] :is(.btn, .link-button, .file-button) {
+:root[data-skin="sticker"] :is(.btn, .link-button, .file-button) {
   background: #ffffff;
 }
 
-:root[data-skin="neo-brutalism"] :is(.btn, .link-button, .file-button, .icon-button):hover:not(:disabled) {
+:root[data-skin="sticker"] :is(.btn, .link-button, .file-button, .icon-button):hover:not(:disabled) {
   transform: translate(-2px, -2px);
   box-shadow: 5px 5px 0 #111111;
 }
 
-:root[data-skin="neo-brutalism"] :is(.btn, .link-button, .file-button, .icon-button):active:not(:disabled) {
+:root[data-skin="sticker"] :is(.btn, .link-button, .file-button, .icon-button):active:not(:disabled) {
   transform: translate(2px, 2px);
   box-shadow: 1px 1px 0 #111111;
 }
 
-:root[data-skin="neo-brutalism"] .btn--primary,
-:root[data-skin="neo-brutalism"] .btn--primary:hover {
+:root[data-skin="sticker"] .btn--primary,
+:root[data-skin="sticker"] .btn--primary:hover {
   color: #ffffff;
   border-color: #111111;
   background: var(--accent);
 }
 
-:root[data-skin="neo-brutalism"] .btn--ghost {
+:root[data-skin="sticker"] .btn--ghost {
   border-style: dashed;
   background: transparent;
   box-shadow: none;
 }
 
-:root[data-skin="neo-brutalism"] .btn--danger,
-:root[data-skin="neo-brutalism"] .btn--danger:hover {
+:root[data-skin="sticker"] .btn--danger,
+:root[data-skin="sticker"] .btn--danger:hover {
   color: #111111;
   border-color: #111111;
   background: #ffc7cf;
 }
 
-:root[data-skin="neo-brutalism"] .player-launch,
-:root[data-skin="neo-brutalism"] .player-launch:hover,
-:root[data-skin="neo-brutalism"] .player-launch:focus-visible {
+:root[data-skin="sticker"] .player-launch,
+:root[data-skin="sticker"] .player-launch:hover,
+:root[data-skin="sticker"] .player-launch:focus-visible {
   color: #ffffff;
   border: 2px solid #111111;
   background: var(--accent);
-  box-shadow: var(--nb-hard-sm);
+  box-shadow: var(--sticker-hard-sm);
 }
 
-:root[data-skin="neo-brutalism"] :is(input, textarea, select) {
+:root[data-skin="sticker"] :is(input, textarea, select) {
   border-width: 2px;
   border-color: #111111;
 }
 
-:root[data-skin="neo-brutalism"] :is(input, textarea, select):focus-visible {
+:root[data-skin="sticker"] :is(input, textarea, select):focus-visible {
   outline: 2px solid #111111;
   outline-offset: 1px;
   box-shadow: 3px 3px 0 var(--accent);
 }
 
-:root[data-skin="neo-brutalism"] :is(button, a, summary):focus-visible {
+:root[data-skin="sticker"] :is(button, a, summary):focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 2px;
 }
