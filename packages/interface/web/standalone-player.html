@@ -53,6 +53,13 @@
       --radius: 0; --decision-left: #d71920; --decision-right: #18181b; --button-ink: #f7f2e9;
       --shadow: 12px 12px 0 rgba(215, 25, 32, 0.38); color-scheme: dark;
     }
+    :root[data-skin="sticker"] {
+      --bg: #fff1d6; --panel: #ffffff; --panel-raised: #fffaf0; --ink: #111111;
+      --muted: #3a3a3a; --accent: #2f3bff; --accent-2: #c2185b; --border: #111111;
+      --raised-ink: #111111; --raised-muted: #3a3a3a;
+      --radius: 10px; --decision-left: #d1203a; --decision-right: #00703f; --button-ink: #ffffff;
+      --shadow: 8px 8px 0 #111111; color-scheme: light;
+    }
     :root[data-skin="terminal"] {
       --bg: #050d09; --panel: #0c1710; --panel-raised: #13251a; --ink: #daf8e5;
       --muted: #91b89d; --accent: #68ff95; --accent-2: #78c6ff; --border: #28543a;
@@ -471,6 +478,13 @@
     :root[data-skin="famicom"] .card::before { height: 9px; background: repeating-linear-gradient(90deg, var(--accent) 0 18px, var(--panel) 18px 24px, var(--accent-2) 24px 42px, var(--panel) 42px 48px); }
     :root[data-skin="famicom"] .choice-button, :root[data-skin="famicom"] .utility-trigger { border-width: 2px; text-transform: uppercase; box-shadow: 3px 3px 0 var(--ink); }
 
+    :root[data-skin="sticker"] body { background: radial-gradient(circle, rgba(17,17,17,.13) 0 1px, transparent 1.4px) 0 0 / 22px 22px, #fff1d6; }
+    :root[data-skin="sticker"] body::before { display: none; }
+    :root[data-skin="sticker"] .project-title, :root[data-skin="sticker"] .utility-drawer__title { font-family: "Arial Black", "Segoe UI Black", Arial, sans-serif; font-weight: 900; letter-spacing: -.01em; }
+    :root[data-skin="sticker"] .card { border: 4px solid #111111; background: #ffffff; color: #111111; box-shadow: 10px 10px 0 #111111; }
+    :root[data-skin="sticker"] .card::before { height: 12px; border-bottom: 3px solid #111111; background: linear-gradient(90deg, #ffd23f 0 34%, #ff8fc7 34% 58%, #5ce1b9 58% 82%, #8fd3ff 82% 100%); }
+    :root[data-skin="sticker"] .choice-button, :root[data-skin="sticker"] .utility-trigger { border: 3px solid #111111; font-weight: 800; box-shadow: 4px 4px 0 #111111; }
+    :root[data-skin="sticker"] .gauge { border: 3px solid #111111; background: #ffffff; box-shadow: 3px 3px 0 #111111; }
     :root[data-skin="phantom"] body { background: radial-gradient(circle at 74% 20%, rgba(215,25,32,.21), transparent 26rem), #09090a; }
     :root[data-skin="phantom"] body::before { opacity: .35; background: repeating-linear-gradient(-18deg, transparent 0 13px, rgba(255,255,255,.035) 13px 14px); mask-image: none; }
     :root[data-skin="phantom"] .masthead { border-bottom: 5px solid var(--accent); }

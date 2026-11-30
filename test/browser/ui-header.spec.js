@@ -11,7 +11,7 @@ import { scanContrast } from "./contrast-scan.js";
  * a little headroom for skin type.
  */
 const ONBOARDING_COMPLETED_KEY = "reigns-agent.creator-web.onboarding-completed";
-const SKINS = ["github-light", "catppuccin-latte", "famicom", "classic", "arcade", "phantom", "terminal"];
+const SKINS = ["github-light", "catppuccin-latte", "famicom", "classic", "arcade", "phantom", "terminal", "sticker"];
 const TABLET_MAX_HEIGHT = 64;
 const PHONE_MAX_HEIGHT = 64;
 const TOUCH_TARGET = 44;
